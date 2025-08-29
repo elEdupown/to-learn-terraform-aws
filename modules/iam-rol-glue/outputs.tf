@@ -1,0 +1,1 @@
+output "arn_rol" { value = aws_iam_role.este.arn }
